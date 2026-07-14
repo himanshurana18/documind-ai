@@ -1,0 +1,17 @@
+{
+  "project_name": "DocuMind AI",
+  "theme_archetype": {
+    "name": "Archetype 4 (Swiss & High-Contrast)",
+    "theme": "Light"
+  },
+  "colors": {
+    "background": { "primary": "#FFFFFF", "secondary": "#F7F7F8", "tertiary": "#EAEAEA" },
+    "text": { "primary": "#0A0A0A", "secondary": "#525252", "tertiary": "#737373", "inverse": "#FFFFFF" },
+    "border": { "default": "#E5E5E5", "focus": "#0A0A0A" },
+    "brand": { "primary": "#0044FF", "hover": "#0033CC", "accent": "#FF3B30" }
+  },
+  "typography": {
+    "fonts": { "headings": "Space Grotesk, sans-serif", "body": "IBM Plex Sans, sans-serif", "mono": "IBM Plex Mono, monospace" }
+  },
+  "notes": "Kept for reference. This is the visual spec the UI in src/pages was built against: sharp 1px borders, rounded-none components, blue (#0044FF) as the single accent color."
+}
